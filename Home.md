@@ -5,6 +5,11 @@
 ## Hardware and connections
 This library is tested with Arduino Uno (R3) and Murata SCA100T-D02 Inclinometer sensor. Some edits have been made so that this library can be used with SCA100T-D01 sensor, but I haven't got access to that type so it remains untested. If someone could verify that the code works with SCA100T-D01 type sensor, it would be very much appreciated.
 
+**Arduino connections**
+You can see the basic SPI-setup in this page: [Arduino - SPI](https://www.arduino.cc/en/Reference/SPI). So use that as a reference for the connections. 
+
+CHIP SELECT pin can be anything you like. Your choice of pin is told to the library when you summon the constructor.
+
 ## Basic Usage
 
 Declare the sensor before the loop:
