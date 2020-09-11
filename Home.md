@@ -1,9 +1,9 @@
-# Using the SCA100TD02 Inclinometer with this library
+# Using the SCA100T Inclinometers with this library
 
 ![SCA100T-D02](https://github.com/CsCrazy85/SCA100TD02/blob/master/Pics/SCA100TD02.JPG)
 
 ## Hardware and connections
-This library is tested with Arduino Uno (R3) and Murata SCA100T-D02 Inclinometer sensor. 
+This library is tested with Arduino Uno (R3) and Murata SCA100T-D02 Inclinometer sensor. Some edits have been made so that this library can be used with SCA100T-D01 sensor, but I haven't got access to that type so it remains untested. If someone could verify that the code works with SCA100T-D01 type sensor, it would be very much appreciated.
 
 ## Basic Usage
 
