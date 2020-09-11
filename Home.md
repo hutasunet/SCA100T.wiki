@@ -18,3 +18,7 @@ Use it like this:
 angle = sensor.getAngle(SCA_ACCEL_X | SCA_ACCEL_Y); 
 
 `angleX = sensor.getAngle(SCA_ACCEL_X); angleY = sensor.getAngle(SCA_ACCEL_Y);`
+
+## Notes about underlying math and the sensor itself
+
+Since I'm not a mathematician, I don't exactly know why asin()-function behaves so weird in Arduino environment. Therefore if you turn the sensor to a 90 degree angle, there will propably be errors in the value. I have tested this code to work with extreme angles to about 85 degrees or so, but above that there will be errors... On the other hand, this type of sensor is not designed to measure extreme angles, SCA100T-sensors are designed to be more of a leveling type sensors.
