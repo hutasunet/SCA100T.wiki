@@ -12,6 +12,8 @@ CHIP SELECT pin can be anything you like. Your choice of pin is told to the libr
 
 ## Basic Usage
 
+**For code examples, go to [examples-folder](https://github.com/CsCrazy85/SCA100T/tree/master/examples)**
+
 Declare the sensor before the loop:
 
 **SCA100TD02** sensorName(chip-select-pin,baudrate,sensorType);
