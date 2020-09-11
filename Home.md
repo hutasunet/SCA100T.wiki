@@ -16,16 +16,17 @@ Declare the sensor before the loop:
 
 **SCA100TD02** sensorName(chip-select-pin,baudrate,sensorType);
 
-Where,
-chip-select-pin = any IO-pin you want
-baudrate = desired speed for the SPI bus (maximum is 500000 (500 kHz) for this type of sensors)
-sensorType = SCA100TD02 or SCA100TD01 depending what you are using
+Where
+* chip-select-pin = any IO-pin you want
+* baudrate = desired speed for the SPI bus (maximum is 500000 (500 kHz) for this type of sensors)
+* sensorType = SCA100TD02 or SCA100TD01 depending what you are using
 
 
 Example:
 `SCA100TD02 mySensor(10,500000,SCA100TD02);`
 
 Use it like:
+
 angle = sensor.getAngle(SCA_ACCEL_X | SCA_ACCEL_Y); 
 
 Example:
