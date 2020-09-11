@@ -9,7 +9,7 @@ This library is tested with Arduino Uno (R3) and Murata SCA100T-D02 Inclinometer
 
 Declare the sensor before the loop:
 
-**SCA100TD02 ** sensorName(chip-select-pin,baudrate);
+**SCA100TD02** sensorName(chip-select-pin,baudrate);
 
 `SCA100TD02 mySensor(10,500000);`
 
