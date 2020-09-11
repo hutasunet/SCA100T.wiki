@@ -15,6 +15,7 @@ CHIP SELECT pin can be anything you like. Your choice of pin is told to the libr
 Declare the sensor before the loop:
 
 **SCA100TD02** sensorName(chip-select-pin,baudrate,sensorType);
+
 Where,
 chip-select-pin = any IO-pin you want
 baudrate = desired speed for the SPI bus (maximum is 500000 (500 kHz) for this type of sensors)
